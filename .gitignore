@@ -1,0 +1,6 @@
+build/
+dist/
+*.xcodeproj/
+__pycache__/
+*.mp4
+*.log
